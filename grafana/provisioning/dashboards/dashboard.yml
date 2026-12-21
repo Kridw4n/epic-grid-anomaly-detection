@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: EPIC Grid Watch
+    orgId: 1
+    folder: EPIC Demo
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 10
+    options:
+      path: ${EPIC_DEMO_DIR}/grafana/dashboards
